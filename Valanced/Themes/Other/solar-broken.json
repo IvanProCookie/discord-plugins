@@ -1,6 +1,6 @@
 {
-  "name": "Solar (Dashed) Icons",
-  "description": "Applies Solar (Broken/Dashed) icon pack via Themes+",
+  "name": "Solar (Broken) Icons",
+  "description": "Applies Solar (Broken) icon pack via Themes+",
   "authors": [
     {
       "name": "Me >:3 (jk)"
@@ -9,6 +9,6 @@
   "spec": 2,
   "plus": {
     "version": 0,
-    "iconpack": "https://githubusercontent.com / mudrhiod / discord-iconpacks / master / plus / solar-broken / config.json"
+    "iconpack": "https://githubusercontent.com/mudrhiod/discord-iconpacks/master/plus/solar-broken/config.json"
   }
 }
