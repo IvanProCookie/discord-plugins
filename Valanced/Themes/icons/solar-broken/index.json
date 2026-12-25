@@ -1,7 +1,9 @@
 {
   "format": 1,
-  "plugins": [
-    {
+  "name": "IvanProCookie Icons",
+  "description": "Custom Valenced Icon Packs",
+  "plugins": {
+    "ivanprocookie.solar-broken": {
       "format": 1,
       "id": "ivanprocookie.solar-broken",
       "name": "Solar (Broken)",
@@ -26,5 +28,5 @@
         "sha256": "e4084c2238d65ab950054399b1f567e8da5b9e81f44af0dba84304f0f0b15df8"
       }
     }
-  ]
+  }
 }
