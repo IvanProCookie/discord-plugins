@@ -15,8 +15,8 @@
       "versions": {
         "1.0.0": {
           "url": "https://raw.githubusercontent.com/IvanProCookie/discord-plugins/refs/heads/main/Valanced/Themes/icons/solar-broken/ivanprocookie.solar-broken@1.0.0.zip",
-          "sha256": "7c7059fcadf5948a2833ddb656f890e3c6e913b93a0cbab267de0c0a9af17a48",
-          "size": 5629732,
+          "sha256": "b1cc2da66ead24ceda7dbde7a9d798c8cb027d7ae57c8ce53b8565b633f96886",
+          "size": 5629400,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
