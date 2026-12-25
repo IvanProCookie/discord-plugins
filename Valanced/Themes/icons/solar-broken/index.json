@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "format": 1,
+      "id": "ivanprocookie.solar-broken",
+      "name": "Solar (Broken)",
+      "description": "Solar (Broken/Dashed) icon pack by 480 Design & WalkQuackBack",
+      "author": "480 Design & WalkQuackBack",
+      "version": "1.0.0",
+      "icon": "PaintPaletteIcon",
+      "dependencies": {
+        "valenced.api": {
+          "version": ">=1 <2"
+        },
+        "discord": {
+          "version": "*"
+        },
+        "valenced.api.themes": {
+          "version": "*"
+        }
+      },
+      "dist": {
+        "script": "index.js",
+        "zip": "ivanprocookie.solar-broken@1.0.0.zip",
+        "sha256": "e4084c2238d65ab950054399b1f567e8da5b9e81f44af0dba84304f0f0b15df8"
+      }
+    }
+  ]
+}
