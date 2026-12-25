@@ -14,7 +14,7 @@
       },
       "versions": {
         "1.0.0": {
-          "url": "https://raw.githubusercontent.com/IvanProCooke/discord-plugins/refs/heads/main/Valanced/Themes/icons/solar-broken/ivanprocookie.solar-broken@1.0.0.zip",
+          "url": "https://raw.githubusercontent.com/IvanProCookie/discord-plugins/refs/heads/main/Valanced/Themes/icons/solar-broken/ivanprocookie.solar-broken@1.0.0.zip",
           "sha256": "e4084c2238d65ab950054399b1f567e8da5b9e81f44af0dba84304f0f0b15df8",
           "size": 5629737,
           "dependencies": {
