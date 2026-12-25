@@ -16,4 +16,4 @@ nothing here yet :P
 ----
 
 and note for me:
-# move everything around, the local icon pack to the icon packs folder in github, the zip to main, same with json, and add more plugins and/or themes, and remove other from themes.
+# move everything around, the local icon pack to the icon packs folder in github, the zip to main, same with json, and add more plugins and/or themes, and remove other from themes. and update the json name and desc when adding more plugins.
